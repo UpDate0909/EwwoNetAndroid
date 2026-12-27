@@ -1,5 +1,10 @@
 # Changelog — EwwoNet для Android
 
+## v2.10.266 (2026-12-27)
+- Синхронное обновление поверх ядра `EwwoNet v2.10.266` (`versionCode 210266`).
+- Устранено превентивное переключение YouTube (`www.youtube.com` / `googlevideo.com`) с прямого desync на зарубежный прокси при не-охлаждённом `ToolDesync` (исправляет гео-блок на RU/СНГ-видео без ручных переключений).
+- При реальном откате YouTube на зарубежный прокси внутри одного скоростного тира мягко предпочитаются `DE` и страны с общим RU/EU каталогом (`CZ, LV, LT, EE, IL, AM, GE, KZ`) без белых списков и с жёстким сохранением чёрного списка.
+
 ## v2.10.265 (2026-12-27)
 - Переход на постоянную релизную подпись (`ewwonet-release.jks`, вне Git) для бесшовных обновлений поверх без удаления (`versionCode 210265`).
 - Поддержка обновлений через GitHub Releases (`github.com/UpDate0909/EwwoNetAndroid/releases/download/` и `objects.githubusercontent.com` / `release-assets.githubusercontent.com`) в `internal/updater`.

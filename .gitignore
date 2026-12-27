@@ -10,3 +10,5 @@ dist/
 *.apk
 *.keystore
 *.jks
+keystore.properties
+ewwo-keys-backup.zip
