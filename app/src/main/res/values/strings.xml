@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">EwwoNet</string>
+    <string name="app_subtitle">Автономный сетевой ускоритель и защита</string>
+    <string name="publisher_name">Ewwo</string>
+    <string name="site_url">https://ewwonet.ewwo.workers.dev/</string>
+    <string name="donate_url">https://ewwonet.ewwo.workers.dev/donate/</string>
+    <string name="latest_api_url">https://ewwonet.ewwo.workers.dev/api/latest</string>
+
+    <string name="nav_home">Главная</string>
+    <string name="nav_proxies">Прокси</string>
+    <string name="nav_settings">Настройки</string>
+    <string name="nav_logs">Лог</string>
+
+    <string name="btn_connect">Включить защиту</string>
+    <string name="btn_disconnect">Отключить защиту</string>
+    <string name="btn_rescan">Обновить узлы</string>
+    <string name="btn_add_proxies">Добавить свои прокси</string>
+    <string name="btn_refresh_logs">Обновить</string>
+    <string name="btn_copy_logs">Копировать</string>
+    <string name="btn_donate">Поблагодарить</string>
+    <string name="btn_share_app">Поделиться</string>
+    <string name="btn_check_update">Проверить обновление</string>
+
+    <string name="vpn_channel_name">Защита EwwoNet</string>
+    <string name="vpn_channel_desc">Состояние локального VPN-туннеля и маршрутизации трафика</string>
+</resources>
