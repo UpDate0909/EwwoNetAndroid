@@ -1,5 +1,8 @@
 # Changelog — EwwoNet для Android
 
+## v2.10.269 (2026-12-28)
+- **Стабилизация пула прокси (`versionCode 210269`, пересобран `ewwocore.aar`):** убраны фоновая проба YouTube на старте VPN и вызовы `RecordDialFailure` / `RotateNode` против глобального пула прокси, которые могли вызывать ротацию рабочих узлов и обрывы соединений. Пассивный 30-минутный откат `androidYouTubeOverseasUntil` (строго при реальном сбое YouTube desync, без трогания пула прокси) сохранён.
+
 ## v2.10.268 (2026-12-28)
 - **Автоисправление YouTube без `WinDivert` (`versionCode 210268`, пересобран `ewwocore.aar`):**
   - В Go-ядро добавлена фоновая проверка `TriggerAndroidYouTubeProbe` (`GET https://www.youtube.com/generate_204` через прямой ByeDPI socket desync). Если прямой путь не отвечает, сбрасывается или блокируется, ядро автоматически переводит **все** YouTube-хосты (`youtube.com`, `youtubei.googleapis.com`, `googlevideo.com`, `ytimg.com`, `ggpht.com`) на проверенный зарубежный прокси-туннель на `30 минут` (мгновенно, без 6-секундных зависаний и минутных сбросов).

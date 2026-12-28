@@ -1,7 +1,7 @@
 # EwwoNet для Android — Автономный ускоритель интернета и умной маршрутизации
 
 [![Platform](https://img.shields.io/badge/Platform-Android%207.0%2B%20(API%2024–35)-3DDC84?style=flat-square&logo=android&logoColor=white)](#)
-[![Version](https://img.shields.io/badge/Version-v2.10.268-22C55E?style=flat-square)](https://github.com/UpDate0909/EwwoNetAndroid/releases)
+[![Version](https://img.shields.io/badge/Version-v2.10.269-22C55E?style=flat-square)](https://github.com/UpDate0909/EwwoNetAndroid/releases)
 [![Core](https://img.shields.io/badge/Core-Go%201.27%20%2B%20Kotlin%20%2B%20gVisor-00ADD8?style=flat-square)](#стек-технологий-и-инженерные-решения)
 [![Telegram](https://img.shields.io/badge/Telegram-%40UpDate0909-26A5E4?style=flat-square&logo=telegram)](https://t.me/UpDate0909)
 [![Donate](https://img.shields.io/badge/%D0%9F%D0%BE%D0%B1%D0%BB%D0%B0%D0%B3%D0%BE%D0%B4%D0%B0%D1%80%D0%B8%D1%82%D1%8C-%D0%9D%D0%B0%20%D0%BA%D0%BE%D1%84%D0%B5-FF6B6B?style=flat-square)](https://ewwonet.ewwo.workers.dev/donate/)
@@ -25,7 +25,7 @@
 
 ## Скачивание и обновление по воздуху
 
-- **Актуальный APK (Android 7.0+, `arm64-v8a` / `armeabi-v7a`):** [Releases → EwwoNet_v2.10.268.apk](https://github.com/UpDate0909/EwwoNetAndroid/releases/latest)
+- **Актуальный APK (Android 7.0+, `arm64-v8a` / `armeabi-v7a`):** [Releases → EwwoNet_v2.10.269.apk](https://github.com/UpDate0909/EwwoNetAndroid/releases/latest)
 - **Постоянная релизная подпись:** все сборки начиная с `v2.10.265` подписываются постоянным release-ключом — последующие обновления ставятся поверх без удаления. *(Если на смартфоне стояла старая тестовая `v2.10.237`, удалите её один раз перед установкой `v2.10.265`.)*
 - **Обновление по воздуху (OTA):**
   - В фоне скачивает новую версию из GitHub Releases / официального сайта и проверяет `SHA-256`, размер и структуру ZIP/`AndroidManifest.xml`.
