@@ -1,5 +1,12 @@
 # Changelog — EwwoNet для Android
 
+## v2.10.268 (2026-12-28)
+- **Автоисправление YouTube без `WinDivert` (`versionCode 210268`, пересобран `ewwocore.aar`):**
+  - В Go-ядро добавлена фоновая проверка `TriggerAndroidYouTubeProbe` (`GET https://www.youtube.com/generate_204` через прямой ByeDPI socket desync). Если прямой путь не отвечает, сбрасывается или блокируется, ядро автоматически переводит **все** YouTube-хосты (`youtube.com`, `youtubei.googleapis.com`, `googlevideo.com`, `ytimg.com`, `ggpht.com`) на проверенный зарубежный прокси-туннель на `30 минут` (мгновенно, без 6-секундных зависаний и минутных сбросов).
+  - Также переключение на 30 минут включается после первого реального сбоя desync на любом YouTube-хосте; при ручном сканировании (`TriggerScan`) или через 30 минут выполняется свежая перепроверка.
+  - Для `www.youtube.com` и `youtubei.googleapis.com` на Android без ядра уменьшен таймаут прямого коннекта (`2500 мс → 1500 мс`).
+  - Поведение Windows с `WinDivert` не изменено.
+
 ## v2.10.267 (2026-12-28)
 - Сохранение найденных рабочих узлов и пулов при обновлении (`versionCode 210267`): в `AssetBootstrap.kt` убрана перезапись `verified_overseas_pool.json`, `working_sources.json`, `working_dns_pool.json`, `working_desync_strategies.json` и `knowledge_base.json` при смене версии — файлы засеваются из APK только если отсутствуют или повреждены (`< 3` байт). При запуске Go-ядро (`preloadVerifiedPool` + Stage 1A) сначала перепроверяет сохранённые узлы и только затем ищет новые.
 - Добавлена кнопка **«О программе»** на главном экране (сетка `2×2` в нижнем блоке); нажатие сразу открывает официальный сайт `https://ewwonet.ewwo.workers.dev/` в новом окне/вкладке браузера (`FLAG_ACTIVITY_NEW_TASK`).
