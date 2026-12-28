@@ -1,5 +1,10 @@
 # Changelog — EwwoNet для Android
 
+## v2.10.267 (2026-12-28)
+- Сохранение найденных рабочих узлов и пулов при обновлении (`versionCode 210267`): в `AssetBootstrap.kt` убрана перезапись `verified_overseas_pool.json`, `working_sources.json`, `working_dns_pool.json`, `working_desync_strategies.json` и `knowledge_base.json` при смене версии — файлы засеваются из APK только если отсутствуют или повреждены (`< 3` байт). При запуске Go-ядро (`preloadVerifiedPool` + Stage 1A) сначала перепроверяет сохранённые узлы и только затем ищет новые.
+- Добавлена кнопка **«О программе»** на главном экране (сетка `2×2` в нижнем блоке); нажатие сразу открывает официальный сайт `https://ewwonet.ewwo.workers.dev/` в новом окне/вкладке браузера (`FLAG_ACTIVITY_NEW_TASK`).
+- Добавлен unit-тест `AssetBootstrapTest`.
+
 ## v2.10.266 (2026-12-27)
 - Синхронное обновление поверх ядра `EwwoNet v2.10.266` (`versionCode 210266`).
 - Устранено превентивное переключение YouTube (`www.youtube.com` / `googlevideo.com`) с прямого desync на зарубежный прокси при не-охлаждённом `ToolDesync` (исправляет гео-блок на RU/СНГ-видео без ручных переключений).

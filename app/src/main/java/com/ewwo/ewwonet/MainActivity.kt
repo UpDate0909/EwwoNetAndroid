@@ -148,6 +148,7 @@ class MainActivity : AppCompatActivity() {
     private fun setupActions() {
         binding.btnPower.setOnClickListener { onPowerClicked() }
         binding.btnRescan.setOnClickListener { triggerScan() }
+        binding.btnAbout.setOnClickListener { openUrl(getString(R.string.site_url)) }
         binding.btnShareApp.setOnClickListener { shareApkInstaller() }
         binding.btnDonate.setOnClickListener { openUrl(getString(R.string.donate_url)) }
         binding.tvFooterSite.setOnClickListener { openUrl(getString(R.string.site_url)) }
@@ -475,7 +476,10 @@ class MainActivity : AppCompatActivity() {
 
     private fun openUrl(url: String) {
         runCatching {
-            startActivity(Intent(Intent.ACTION_VIEW, Uri.parse(url)))
+            val intent = Intent(Intent.ACTION_VIEW, Uri.parse(url)).apply {
+                addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
+            }
+            startActivity(intent)
         }.onFailure {
             toast("Не удалось открыть ссылку")
         }
