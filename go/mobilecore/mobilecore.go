@@ -59,6 +59,11 @@ func InvokeAPI(method, path, jsonBody string) (string, error) {
 	return core.InvokeAPI(method, path, jsonBody)
 }
 
+// ProxyAddr returns the active local mixed HTTP/SOCKS5 listener address (e.g. "127.0.0.1:41234").
+func ProxyAddr() string {
+	return core.ProxyAddr()
+}
+
 // GetStatusJSON returns the live Zero-Mock EwwoNet status payload as JSON.
 func GetStatusJSON() (string, error) {
 	return core.GetStatusJSON()

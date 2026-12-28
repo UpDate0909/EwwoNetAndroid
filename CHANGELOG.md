@@ -1,5 +1,8 @@
 # Changelog — EwwoNet для Android
 
+## v2.10.270 (2026-12-28)
+- Обновление поверх ядра с прямым маршрутом (`laneDirect`, без прокси) для `24h.tv` (**24ТВ**), `smotreshka.tv`, `peers.tv`, `limehd.tv`, `premier.one`, `more.tv` и экспортом `ProxyAddr()` (`versionCode 210270`, пересобран `ewwocore.aar`).
+
 ## v2.10.269 (2026-12-28)
 - **Стабилизация пула прокси (`versionCode 210269`, пересобран `ewwocore.aar`):** убраны фоновая проба YouTube на старте VPN и вызовы `RecordDialFailure` / `RotateNode` против глобального пула прокси, которые могли вызывать ротацию рабочих узлов и обрывы соединений. Пассивный 30-минутный откат `androidYouTubeOverseasUntil` (строго при реальном сбое YouTube desync, без трогания пула прокси) сохранён.
 
